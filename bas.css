@@ -1,0 +1,352 @@
+:root {
+  --pink: #e84393;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, "poppins" sans-serif;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: 0.2s linear;
+}
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  overflow-x: hidden;
+}
+section {
+  padding: 2rem 9%;
+}
+.heading {
+  text-align: center;
+  font-size: 4rem;
+  color: #333;
+  padding: 1rem;
+  margin: 2rem;
+  background: rgba(255, 51, 153, 0.05);
+}
+.heading span {
+  color: var(--pink);
+}
+#btn {
+  display: inline-block;
+  margin-top: 1rem;
+  border-radius: 5rem; 
+   background: black;
+  color: #fff;
+  padding: 0.9rem 3.5rem;
+  cursor: pointer;
+  font-size: 1.7rem;
+}
+
+/* .btn:hover {
+  /* background: var(--pink); */
+
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  padding: 2rem 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  box-shadow: 0 0.5rem 1 rem rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+  font-size: 3rem;
+  color: #333;
+  font-weight: bolder;
+}
+header .logo span {
+  color: var(--pink);
+}
+
+header .navbar a {
+  font-size: 2rem;
+  padding: 0 1.5rem;
+  color: orange;
+}
+
+header .icons a {
+  font-size: 3rem;
+  color: #333;
+  margin-left: 1.5rem;
+}
+header .icons a:hover {
+  color: var(--pink);
+}
+header #toggler {
+  display: none;
+}
+
+
+header .fa-bars {
+  font-size: 3rem;
+  color: #333;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+  border: 1rem solid rgba(0, 0, 0, 0.3);
+  display: none;
+}
+
+
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  width: 100%;
+  min-height: 100vh;
+  background-image: linear-gradient(
+      rgba(53, 56, 62, 0.7),
+      rgba(53, 56, 62, 0.7)
+    ),
+    url(images/Pizza.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+
+@media (max-width: 343px) {
+  .content {
+    margin-left: -45px;
+    margin-right: 45px;
+  }
+}
+
+
+.home .content {
+  max-width: 50rem;
+  animation: fadeInLeft 3s ease infinite;
+}
+
+
+.home h3 {
+  font-size: 6rem;
+  color: rgb(255, 255, 255);
+  animation: left-right ease 2s infinite;
+}
+
+
+
+.content {
+  margin-top: -450px;
+  margin-bottom: -550px;
+}
+
+.home .content span {
+  font-size: 3.5rem;
+  color: rgb(163, 34, 255);
+  padding: 1rem 0;
+  line-height: 1.5;
+}
+
+.home .content p {
+  font-size: 2rem;
+  color: rgb(246, 246, 246);
+  padding: 1rem 0;
+  line-height: 1.5;
+}
+
+
+@media (max-width: 768px) {
+  html .fa-bars {
+    display: block;
+  }
+
+  header .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #eee;
+    border-top: 1rem solid rgba(0, 0, 0, 0.1);
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  }
+
+
+  header #toggler:checked ~ .navbar {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+  }
+
+  header .navbar a {
+    margin: 1.5rem;
+    padding: 1.5rem;
+    background: #fff;
+    border: 1rem solid rgb(0, 0, 0, 0.1);
+    display: block;
+  }
+
+
+
+  .home .content h3 {
+    font-size: 5rem;
+  }
+  .home .content span {
+    font-size: 2.5rem;
+  }
+
+  /* icons */
+  .icons-container .icons h3 {
+    font-size: 2rem;
+  }
+  .icons-container .icons span {
+    font-size: 1.7rem;
+  }
+}
+
+
+@media (max-width: 450px) {
+  html {
+    font-size: 50%;
+  }
+
+  /* about
+  .heading {
+    font-size: 3rem;
+    margin-top: 0;
+  } */
+}
+
+
+
+/* review */
+
+.review {
+  margin-top: 100px;
+}
+.review .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* muhim box */
+
+.review .box-container .box {
+  flex: 1 1 25rem;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.3);
+  border-radius: 0.5rem;
+  padding: 2rem 2rem;
+  position: relative;
+  border: 0.1rem solid rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* falaraha 2 xabo */
+
+.review .box-container .box .fa-quote-right {
+  position: absolute;
+  bottom: 1rem;
+  right: 1.5rem;
+  font-size: 4rem;
+  color: #eee;
+}
+
+.review .box-container .box .user {
+  display: flex;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.review .box-container .box .stars i {
+  color: var(--pink);
+  font-size: 2rem;
+}
+
+.review .box-container .box p {
+  color: #999;
+  font-size: 1.5rem;
+  line-height: 1.5rem;
+  padding: 0.7rem 0;
+}
+
+.review .box-container .box .user img {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 1rem;
+}
+.review .box-container .box .user h3 {
+  font-size: 2rem;
+  color: #333;
+}
+.review .box-container .box .user span {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+
+
+
+
+
+/* footer */
+.footer {
+  background: black;
+}
+
+.footer .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer .box-container .box {
+  flex: 1 1 25rem;
+}
+
+.footer .box-container .box h3 {
+  color: white;
+  font-size: 2.5rem;
+  padding: 1rem 0;
+}
+
+.footer .box-container .box a {
+  display: block;
+  color: white;
+  font-size: 1.5rem;
+  padding: 1rem 0;
+}
+
+.footer .box-container .box a:hover {
+  color: var(--pink);
+  text-decoration: underline;
+}
+
+.footer .box-container .box img {
+  margin-top: 1rem;
+}
+
+.footer .credit {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  padding-top: 2.5rem;
+  font-size: 2rem;
+  color: white;
+  border-top: 0.1rem solid rgba(0, 0, 0, 0.1);
+}
+
+.footer .credit span {
+  color: var(--pink);
+}
+
+
+
+
+
